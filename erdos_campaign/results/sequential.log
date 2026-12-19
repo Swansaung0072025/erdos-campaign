@@ -1,0 +1,6 @@
+[2026-12-12 11:41:21] ======================================================================
+[2026-12-12 11:41:21] SEQUENTIAL CAMPAIGN START (deep work: one job at a time, full CPU)
+[2026-12-12 11:41:21] Total jobs queued: 15
+[2026-12-12 11:41:21] ======================================================================
+[2026-12-12 11:41:21] --- Job 1/15 ---
+[2026-12-12 11:41:21] START 500_n09_turan: C:\Users\NYAN SWAN SAUNG\ERDOS_AUTONOMOUS_RESEARCH\.venv\Scripts\python.exe C:\Users\NYAN SWAN SAUNG\ERDOS_AUTONOMOUS_RESEARCH\erdos_campaign\encoders\erdos500_maxsat.py --n 9  (budget 14400s)

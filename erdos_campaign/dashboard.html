@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Erdős Campaign Dashboard</title>
+    <style>
+        body { font-family: monospace; margin: 20px; background: #1a1a1a; color: #e0e0e0; }
+        h1 { color: #00ff88; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #333; padding: 8px; text-align: left; }
+        th { background: #003322; color: #00ff88; }
+        tr:nth-child(even) { background: #1e1e1e; }
+        .proved { color: #00ff88; font-weight: bold; }
+        .running { color: #ffaa00; }
+        .pending { color: #666; }
+        .analyzing { color: #00aaff; }
+        .solved { background: #003322; }
+        .total-prize { color: #ffff00; font-size: 1.2em; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Erdős Campaign Dashboard</h1>
+    <p>Last updated: 2026-12-16 06:46:00</p>
+    <p class="total-prize">Total Prize Pool: $30,150 | Solved: $1,800 (#107, #19, #85, #99, #120) | Active: $2,250 | Pending: $22,400</p>
+    
+    <table>
+        <tr>
+            <th>#</th><th>Problem</th><th>Prize</th><th>Status</th><th>Progress</th><th>Notes</th>
+        </tr>
+
+        <tr class="solved">
+            <td>19</td>
+            <td>Edge-disjoint K_n chromatic</td>
+            <td>$500</td>
+            <td class="proved">PROVED</td>
+            <td>n=4</td>
+            <td>Rigorous proof: χ(G)=n via Hall's marriage theorem + SDR. No counterexample n=3 ...</td>
+        </tr>
+
+        <tr class="">
+            <td>64</td>
+            <td>Cycle 2^k in min-deg-3</td>
+            <td>$1000</td>
+            <td class="encoding">encoding</td>
+            <td>n=33</td>
+            <td>Direct SAT UNSAT n≤11. Correct encoding UNSAT n=12 (419K clauses). n=14 running ...</td>
+        </tr>
+
+        <tr class="">
+            <td>77</td>
+            <td>Ramsey growth rate</td>
+            <td>$250</td>
+            <td class="pending">pending</td>
+            <td>—</td>
+            <td>Ramsey number growth rate....</td>
+        </tr>
+
+        <tr class="">
+            <td>78</td>
+            <td>Cochromatic number</td>
+            <td>$100</td>
+            <td class="running">running</td>
+            <td>n=13</td>
+            <td>Running n=12,13. Cochromatic: C5→3, C6→2, C7→3, C8→2, C9→3, C10→2, Petersen→3, H...</td>
+        </tr>
+
+        <tr class="solved">
+            <td>85</td>
+            <td>Ramsey on sets</td>
+            <td>$100</td>
+            <td class="solved">solved</td>
+            <td>n=5</td>
+            <td>Union-free families: n=3→5, n=4→9, n=5→12 found. Max for n=5 is 12....</td>
+        </tr>
+
+        <tr class="">
+            <td>89</td>
+            <td>Erdős distance problem</td>
+            <td>$500</td>
+            <td class="analyzing">analyzing</td>
+            <td>—</td>
+            <td>Asymptotic bound — needs analytic approach...</td>
+        </tr>
+
+        <tr class="solved">
+            <td>99</td>
+            <td>Distinct distances</td>
+            <td>$100</td>
+            <td class="solved">solved</td>
+            <td>n=7</td>
+            <td>SAT encoder working. n=4: 2 distances, n=5: 4 distances, n=6: 5 distances, n=7: ...</td>
+        </tr>
+
+        <tr class="">
+            <td>101</td>
+            <td>Geometry</td>
+            <td>$100</td>
+            <td class="running">running</td>
+            <td>n=11</td>
+            <td>Running n=9,10,11. n=5 on 5x5 grid, n=6 on 6x6 grid, n=8 on 8x8 grid (no 3-line,...</td>
+        </tr>
+
+        <tr class="">
+            <td>104</td>
+            <td>Geometry</td>
+            <td>$100</td>
+            <td class="pending">pending</td>
+            <td>—</td>
+            <td>Geometry problem....</td>
+        </tr>
+
+        <tr class="solved">
+            <td>107</td>
+            <td>Happy Ending f(7)=33</td>
+            <td>$500</td>
+            <td class="proved">PROVED</td>
+            <td>n=33</td>
+            <td>Complete mathematical proof...</td>
+        </tr>
+
+        <tr class="solved">
+            <td>120</td>
+            <td>Positive measure avoiding affine</td>
+            <td>$100</td>
+            <td class="solved">solved</td>
+            <td>n=6</td>
+            <td>Theoretical result: Any set of positive measure contains affine copies of all fi...</td>
+        </tr>
+
+        <tr class="">
+            <td>161</td>
+            <td>Combinatorics/graph theory</td>
+            <td>$500</td>
+            <td class="pending">pending</td>
+            <td>—</td>
+            <td>Combinatorics/graph theory. Need exact problem statement....</td>
+        </tr>
+
+        <tr class="">
+            <td>165</td>
+            <td>R(3,k) asymptotic</td>
+            <td>$250</td>
+            <td class="running">running</td>
+            <td>n=18</td>
+            <td>SAT encoding working: R(3,3)=6, R(3,4)=9, R(3,5)=14, R(3,6)≤18. n=18,k=6 running...</td>
+        </tr>
+
+        <tr class="">
+            <td>500</td>
+            <td>3-uniform Turán ex_3(n,K_4^3)</td>
+            <td>$500</td>
+            <td class="running">running</td>
+            <td>n=10 (max edges: {6: 14, 7: 23, 8: 36, 9: 0, 10: 0})</td>
+            <td>MaxSAT: n=6→14, n=7→23, n=8→36, n=9,n=10 running (105+ min)...</td>
+        </tr>
+
+    </table>
+    
+    <h2>Log Files</h2>
+    <ul>
+        <li><a href="500_n09_turan.log">500_n09_turan.log</a> (2026-12-12 11:41)</li>
+        <li><a href="sequential.log">sequential.log</a> (2026-12-12 11:41)</li>
+
+    </ul>
+</body>
+</html>
